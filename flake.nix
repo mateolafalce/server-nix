@@ -1,5 +1,5 @@
 {
-  description = "Generic NixOS configuration for a Linux application server";
+  description = "NixOS setup for a Linux server with SSH, Docker, MySQL, Caddy, Node, Python, Rust, and PHP";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";

@@ -1,6 +1,6 @@
 # server-nix
 
-Generic Nix configuration for a Linux application server.
+NixOS setup for a Linux server with SSH, Docker, MySQL, Caddy, Node, Python, Rust, and PHP.
 
 Limits: [`docs/limits.md`](docs/limits.md).
 
