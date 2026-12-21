@@ -1,0 +1,10 @@
+result
+result-*
+.direnv
+.env
+.env.*
+!.env.example
+*.qcow2
+*.iso
+secrets/
+.DS_Store
